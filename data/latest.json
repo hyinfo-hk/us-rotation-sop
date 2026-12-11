@@ -2,12 +2,12 @@
   "schema": "us-rotation-sop/v1",
   "calendar_date": "2026-12-11",
   "session_date": "2026-12-10",
-  "generated_at": "2026-12-11T13:56:13.595685+08:00",
+  "generated_at": "2026-12-11T18:52:11.899574+08:00",
   "source": "github-actions-yfinance",
   "vix": {
-    "c": 26.23,
-    "d1": 26.53,
-    "w1": 42.09
+    "c": 26.04,
+    "d1": -0.72,
+    "w1": 20.17
   },
   "indices": [
     {
